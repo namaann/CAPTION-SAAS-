@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+faiss-cpu
+numpy
+groq
+python-dotenv
+onnxruntime
+psutil
