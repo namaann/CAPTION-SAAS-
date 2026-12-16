@@ -1,0 +1,58 @@
+# Large dataset directories & downloaded images
+datasets/
+RedditImages/
+instagram_data/
+instagram_data2/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+
+# Explicitly track all frontend public assets (hero images, icons, previews)
+!frontend/public/**
+frontend/public/RedditImages/
+
+# Raw intermediate ONNX export directory
+backend/onnx_clip/
+
+
+
+# Large CSV & JSON result files
+*.csv
+*_results.json
+
+# Node & Next.js dependencies / build output
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+.vercel/
+
+# macOS / Windows System metadata
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+.env
+recovery-codes.txt
+venv/
+ENV/
+
+# Large archives
+*.zip
+*.tar.gz
+*.7z
+.env
+
+
+#raw vectors not needed 
+vectors/embeddings.npy
+vectors/image_ids.json
+*.npy
